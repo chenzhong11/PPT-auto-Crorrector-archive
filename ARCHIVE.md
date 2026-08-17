@@ -1,5 +1,9 @@
 # 归档说明（ARCHIVE）
 
+## 声明
+
+本项目基于开源项目 [AkanthaWang/PPT-auto-Crorrector](https://github.com/AkanthaWang/PPT-auto-Crorrector) 二次开发。**仅作本课题组自用归档备份，非官方分发版本**，不代表上游作者立场。上游沿用其原有 LICENSE（见 `LICENSE`）；本归档在其之上新增的脚本、文档与修改以相同许可共享。如上游作者或任何第三方对此有异议，可随时联系下架。
+
 本仓库是 `PPT-auto-Crorrector` 项目的**核心文件归档备份**，用于记录"会议 PPT 照片屏自动定位矫正 + 按内容分场合 PDF"的完整流程，不含原始照片与任何图像产出。
 
 ## 来源
